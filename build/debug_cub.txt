@@ -1,0 +1,14 @@
+CHAR: U+0631
+  -> inserted, line len=2, cx=2
+CHAR: U+0631
+  -> inserted, line len=4, cx=4
+CHAR: U+0624
+  -> inserted, line len=6, cx=6
+CHAR: U+064A
+  -> inserted, line len=8, cx=8
+CHAR: U+0633
+  -> inserted, line len=10, cx=10
+CHAR: U+064A
+  -> inserted, line len=12, cx=12
+CHAR: U+064A
+  -> inserted, line len=14, cx=14
