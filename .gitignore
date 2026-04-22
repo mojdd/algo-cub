@@ -1,0 +1,8 @@
+# Build output
+build/
+# Nested clone / scratch (not part of cub)
+_tmp_lo/
+
+*.exe
+*.o
+*.obj
